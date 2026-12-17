@@ -1,5 +1,8 @@
 [한국어](README.ko.md) | [English](README.en.md) | [日本語](README.ja.md) | [中文](README.zh.md)
 
+Requirements: a free [Cloudflare](https://dash.cloudflare.com/sign-up) account, a Google account, and Node.js
+
+
 # Gmail Relay API One-Click Install
 
 A narrow-scope Gmail relay API for AI agents. It allows mail lookup, labels, and filters only, and blocks sending, trash, and permanent deletion. Tokens are kept separate per agent.

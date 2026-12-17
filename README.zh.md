@@ -1,5 +1,8 @@
 [한국어](README.ko.md) | [English](README.en.md) | [日本語](README.ja.md) | [中文](README.zh.md)
 
+准备: [Cloudflare](https://dash.cloudflare.com/sign-up) 免费账号、Google 账号、Node.js
+
+
 # Gmail 中继 API 一键安装
 
 供 AI 代理使用的窄范围 Gmail 中继 API。只允许邮件查询、标签和过滤器，阻止发送、回收站和永久删除。令牌按代理分别保存。

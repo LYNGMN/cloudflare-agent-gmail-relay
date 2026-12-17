@@ -1,5 +1,8 @@
 [한국어](README.ko.md) | [English](README.en.md) | [日本語](README.ja.md) | [中文](README.zh.md)
 
+必要なもの: [Cloudflare](https://dash.cloudflare.com/sign-up) 無料アカウント、Google アカウント、Node.js
+
+
 # Gmail 中継 API ワンクリックインストール
 
 AI エージェント向けの狭い範囲の Gmail 中継 API。メール 조회、ラベル、フィルターだけを許可し、送信、ゴミ箱、完全削除はブロックする。トークンはエージェントごとに分ける。

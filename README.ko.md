@@ -1,5 +1,8 @@
 [한국어](README.ko.md) | [English](README.en.md) | [日本語](README.ja.md) | [中文](README.zh.md)
 
+준비물: [Cloudflare](https://dash.cloudflare.com/sign-up) 무료 계정, Google 계정, Node.js
+
+
 # Gmail 중계 API 원클릭 설치
 
 AI 에이전트들이 쓰는 좁은 범위의 Gmail 중계 API다. 메일 조회, 라벨, 필터만 허용하고 발송, 휴지통, 영구 삭제는 막는다. 토큰은 에이전트별로 따로 둔다.

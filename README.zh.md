@@ -7,7 +7,7 @@
 ## 简单安装
 
 1. 解压文件。
-2. Mac 双击 `설치.command`，Windows 双击 `설치.bat`。Mac 首次可能需要右键点击 → 打开。
+2. Mac 双击 `install.command`，Windows 双击 `install.bat`。Mac 首次可能需要右键点击 → 打开。
 3. 出现 Cloudflare 登录窗口时登录并允许。
 4. 从账户表中输入要部署的账户编号。
 5. 依次粘贴三个 Google 秘密值。输入时会显示与字符数相同的星号。

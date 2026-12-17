@@ -7,7 +7,7 @@ A narrow-scope Gmail relay API for AI agents. It allows mail lookup, labels, and
 ## Easy Install
 
 1. Unzip the package.
-2. Double-click `설치.command` on Mac or `설치.bat` on Windows. On Mac, the first time you may need to right-click and choose Open.
+2. Double-click `install.command` on Mac or `install.bat` on Windows. On Mac, the first time you may need to right-click and choose Open.
 3. When the Cloudflare login window opens, sign in and allow access.
 4. Enter the number of the account to deploy to from the account table.
 5. Paste the three Google secrets one by one. Asterisks show as you type.
